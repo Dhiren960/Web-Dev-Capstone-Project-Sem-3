@@ -164,10 +164,10 @@ export default function LoginPage() {
         <div className="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <div className="flex items-center gap-2 text-slate-900">
             <KeyRound className="h-4 w-4 text-brand-600" />
-            <h2 className="text-base font-bold">Demo & Viva Test Accounts</h2>
+            <h2 className="text-base font-bold">Demo Test Accounts</h2>
           </div>
           <p className="mt-1 text-xs text-slate-500">
-            Click any role below to fill and sign in immediately with seeded store data.
+            Click any role below to sign in quickly.
           </p>
 
           <div className="mt-4 space-y-3">
@@ -177,14 +177,11 @@ export default function LoginPage() {
                 className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 flex items-center justify-between gap-3"
               >
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span
-                      className={`inline-block rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase ${acc.badge}`}
-                    >
-                      {acc.role}
-                    </span>
-                    <span className="text-xs font-semibold text-slate-600">{acc.name}</span>
-                  </div>
+                  <span
+                    className={`inline-block rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase ${acc.badge}`}
+                  >
+                    {acc.role}
+                  </span>
                   <p className="mt-1 text-xs font-bold text-slate-900 truncate">{acc.email}</p>
                   <p className="text-[11px] text-slate-500 font-mono">{acc.pass}</p>
                 </div>

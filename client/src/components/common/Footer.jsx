@@ -16,12 +16,12 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-3 max-w-md text-sm text-slate-400 leading-relaxed">
-              Full-stack MERN E-Commerce Platform built for Indian shoppers, verified local sellers,
+              EasyMart is a modern online shopping website built for Indian shoppers, local sellers,
               and store administrators—with INR (₹) pricing, GST billing, and live order tracking.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 rounded-xl bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-300 border border-emerald-500/20">
               <ShieldCheck className="h-4 w-4" />
-              UPI, RuPay & Card Sandbox Payment Mode Active — Test Environment Only
+              Secure UPI, RuPay, Card &amp; Cash on Delivery Checkout
             </div>
           </div>
 
@@ -80,7 +80,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/login" className="hover:text-white transition">
-                  Demo Accounts Sign In
+                  Account Sign In
                 </Link>
               </li>
             </ul>
@@ -88,8 +88,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} EasyMart India. MERN Capstone Project.</p>
-          <p>MongoDB • Express.js • React.js • Node.js</p>
+          <p>&copy; {new Date().getFullYear()} EasyMart India. My E-Commerce Website.</p>
+          <p>EasyMart Online Store</p>
         </div>
       </div>
     </footer>

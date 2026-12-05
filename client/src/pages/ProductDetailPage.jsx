@@ -223,7 +223,7 @@ export default function ProductDetailPage() {
             )}
           </div>
           <p className="mt-1 text-xs text-slate-500">
-            Exclusive of 18% GST at checkout • Free Pan-India delivery on orders ₹999+
+            Exclusive of 18% GST at checkout • Free delivery on orders ₹999+
           </p>
 
           <div className="mt-4">
@@ -358,7 +358,7 @@ export default function ProductDetailPage() {
           <div className="mt-4 flex items-center gap-2 rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-xs text-slate-600">
             <Truck className="h-4 w-4 text-brand-600 shrink-0" />
             <span>
-              Estimated Pan-India Dispatch: <strong>2–4 business days</strong> (Bengaluru, Mumbai, Delhi NCR &amp; all major cities).
+              Estimated Delivery: <strong>2–4 business days</strong> (Bengaluru, Mumbai, Delhi NCR &amp; all major cities).
             </span>
           </div>
 

@@ -1521,7 +1521,7 @@ const seedDatabase = async () => {
     statusHistory: [
       {
         status: 'Placed',
-        note: 'Order placed via simulated UPI wallet.',
+        note: 'Order placed via UPI wallet.',
         updatedBy: customerPriya._id,
         timestamp: new Date(Date.now() - 8 * 86400000),
       },
@@ -1587,7 +1587,7 @@ const seedDatabase = async () => {
     statusHistory: [
       {
         status: 'Placed',
-        note: 'Order placed via simulated test card.',
+        note: 'Order placed via online card payment.',
         updatedBy: customerPriya._id,
         timestamp: new Date(Date.now() - 3 * 86400000),
       },

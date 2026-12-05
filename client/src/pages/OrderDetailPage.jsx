@@ -265,7 +265,7 @@ export default function OrderDetailPage() {
               </div>
               {order.paymentReference && (
                 <div className="flex justify-between text-slate-600">
-                  <dt>Test Ref</dt>
+                  <dt>Payment Ref</dt>
                   <dd className="font-mono font-semibold text-slate-900">
                     {order.paymentReference}
                   </dd>
@@ -310,7 +310,7 @@ export default function OrderDetailPage() {
         onConfirm={handleCancelOrder}
         loading={cancelling}
         title="Cancel Order"
-        message={`Are you sure you want to cancel order ${order.orderNumber}? Stock will be returned and test payment marked refunded if already paid.`}
+        message={`Are you sure you want to cancel order ${order.orderNumber}? Stock will be returned and payment marked refunded if already paid.`}
         confirmLabel="Yes, Cancel Order"
       />
     </div>

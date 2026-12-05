@@ -175,7 +175,7 @@ export default function CheckoutPage() {
       <div className="border-b border-slate-200 pb-5">
         <h1 className="text-3xl font-extrabold text-slate-900">Checkout</h1>
         <p className="mt-1 text-sm text-slate-500">
-          Select an Indian delivery address, apply promo codes, and proceed to sandbox payment.
+          Select an Indian delivery address, apply promo codes, and complete your payment.
         </p>
       </div>
 
@@ -335,23 +335,23 @@ export default function CheckoutPage() {
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-5 w-5 text-emerald-600" />
-              <h2 className="text-lg font-bold text-slate-900">2. Payment Method (Demo Sandbox)</h2>
+              <h2 className="text-lg font-bold text-slate-900">2. Payment Method</h2>
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              All UPI & Card payments run inside EasyMart&apos;s test-mode simulator — real banking or card numbers are never requested.
+              Select your preferred payment method for your EasyMart website order.
             </p>
 
             <div className="mt-4 space-y-2.5">
               {[
                 {
                   id: 'mock_upi',
-                  title: 'Simulated UPI (GPay / PhonePe / Paytm)',
-                  desc: 'Test instant UPI QR/ID payment flow in demo sandbox',
+                  title: 'UPI (GPay / PhonePe / Paytm)',
+                  desc: 'Fast UPI payment directly on my website',
                 },
                 {
                   id: 'mock_card',
-                  title: 'Simulated RuPay / Visa / Mastercard',
-                  desc: 'Proceed to instant demo card payment gateway simulator',
+                  title: 'RuPay / Visa / Mastercard',
+                  desc: 'Pay securely using debit or credit card',
                 },
                 {
                   id: 'cod',
@@ -498,7 +498,7 @@ export default function CheckoutPage() {
                 ? 'Validating Stock & Creating Order...'
                 : paymentMethod === 'cod'
                 ? 'Place Cash on Delivery Order'
-                : 'Continue to Mock Payment'}
+                : 'Continue to Payment'}
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>

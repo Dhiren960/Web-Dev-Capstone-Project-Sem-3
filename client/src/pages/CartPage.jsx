@@ -66,11 +66,11 @@ export default function CartPage() {
               <span className="font-bold text-brand-600">
                 {formatCurrency(remainingForFreeShipping)}
               </span>{' '}
-              more to unlock <span className="font-bold">Free Pan-India Express Delivery</span>!
+              more to unlock <span className="font-bold">Free Standard Delivery</span>!
             </p>
           ) : (
             <p className="text-xs font-bold text-emerald-700">
-              You&apos;ve unlocked Free Pan-India Express Delivery on this order!
+              You&apos;ve unlocked Free Standard Delivery on this order!
             </p>
           )}
           <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">

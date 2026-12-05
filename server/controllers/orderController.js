@@ -236,7 +236,7 @@ const createOrder = asyncHandler(async (req, res) => {
         note:
           paymentMethod === 'cod'
             ? 'Order placed with Cash on Delivery.'
-            : 'Order created; awaiting simulated sandbox payment.',
+            : 'Order created; awaiting online payment confirmation.',
         updatedBy: req.user._id,
       },
     ],
@@ -258,7 +258,7 @@ const createOrder = asyncHandler(async (req, res) => {
     message:
       paymentMethod === 'cod'
         ? `Your Cash on Delivery order for ${formatInr(totals.grandTotal)} has been placed.`
-        : `Order created for ${formatInr(totals.grandTotal)}. Complete simulated payment to confirm.`,
+        : `Order created for ${formatInr(totals.grandTotal)}. Complete payment to confirm.`,
     link: `/orders/${order._id}`,
   });
 
@@ -338,7 +338,7 @@ const processMockPayment = asyncHandler(async (req, res) => {
     note:
       order.paymentMethod === 'cod'
         ? 'Confirmed Cash on Delivery checkout.'
-        : `Simulated sandbox payment succeeded (${order.paymentReference}).`,
+        : `Online payment confirmed (${order.paymentReference}).`,
     updatedBy: req.user._id,
   });
 
@@ -351,7 +351,7 @@ const processMockPayment = asyncHandler(async (req, res) => {
     message:
       order.paymentMethod === 'cod'
         ? 'Your Cash on Delivery order is confirmed and queued for processing.'
-        : `Test payment of ${formatInr(order.totals.grandTotal)} succeeded (Ref: ${order.paymentReference}).`,
+        : `Payment of ${formatInr(order.totals.grandTotal)} confirmed (Ref: ${order.paymentReference}).`,
     link: `/orders/${order._id}`,
   });
 

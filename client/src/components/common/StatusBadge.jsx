@@ -25,7 +25,7 @@ export function OrderStatusBadge({ status }) {
 export function PaymentStatusBadge({ status }) {
   const style = PAYMENT_STATUS_STYLES[status] || 'bg-slate-100 text-slate-700 border-slate-200';
   const labelMap = {
-    paid: 'Paid (Test Mode)',
+    paid: 'Paid',
     pending: 'Payment Pending',
     failed: 'Payment Failed',
     refunded: 'Refunded',

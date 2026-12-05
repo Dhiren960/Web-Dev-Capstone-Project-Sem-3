@@ -192,8 +192,8 @@ export default function HomePage() {
               <Truck className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-sm font-bold text-slate-900">Free Pan-India Delivery</p>
-              <p className="text-xs text-slate-500">On all orders above ₹999</p>
+              <p className="text-sm font-bold text-slate-900">Fast Nationwide Delivery</p>
+              <p className="text-xs text-slate-500">Free delivery on orders above ₹999</p>
             </div>
           </div>
           <div className="flex items-center gap-3.5">
@@ -201,8 +201,8 @@ export default function HomePage() {
               <ShieldCheck className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-sm font-bold text-slate-900">UPI, Cards & COD Ready</p>
-              <p className="text-xs text-slate-500">Atomic stock check + test gateway</p>
+              <p className="text-sm font-bold text-slate-900">UPI, Cards &amp; COD Ready</p>
+              <p className="text-xs text-slate-500">Safe checkout with instant confirmation</p>
             </div>
           </div>
           <div className="flex items-center gap-3.5">

@@ -95,7 +95,7 @@ export default function ForgotResetPasswordPage() {
               <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs text-emerald-900">
                 <div className="flex items-center gap-1.5 font-bold">
                   <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  Demo Sandbox Reset Token
+                  Password Reset Token
                 </div>
                 <p className="mt-1 font-mono break-all bg-white/80 rounded px-2 py-1 border border-emerald-200">
                   {devToken}

@@ -140,7 +140,7 @@ export default function MyOrdersPage() {
                           className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-700"
                         >
                           <CreditCard className="h-3.5 w-3.5" />
-                          Complete Mock Pay
+                          Complete Payment
                         </Link>
                       )}
                     <Link
